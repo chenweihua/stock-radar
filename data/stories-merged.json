@@ -1,7 +1,124 @@
 {
-  "generated_at": "2026-12-20T00:18:10.100546+00:00",
-  "total_stories": 20,
+  "generated_at": "2026-12-21T00:51:28.327935+00:00",
+  "total_stories": 63,
   "stories": [
+    {
+      "story_id": "e14001dc0e88",
+      "title": "[301259 艾布鲁] 关于向参股公司发函主张投资回购权利暨相关事项进展及风险提示公告",
+      "label": "capital",
+      "label_zh": "资本运作",
+      "importance_label": "high",
+      "importance_score": 75,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735546.pdf",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735546.pdf",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 75
+        }
+      ]
+    },
+    {
+      "story_id": "e9a3a5a6a291",
+      "title": "[601619 嘉泽新能] 嘉泽新能源股份有限公司关于实施2026年中期权益分派后调整回购股份价格上限的公告",
+      "label": "capital",
+      "label_zh": "资本运作",
+      "importance_label": "high",
+      "importance_score": 75,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735471.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735471.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 75
+        }
+      ]
+    },
+    {
+      "story_id": "a240b643316a",
+      "title": "[300791 仙乐健康] 关于回购注销2026年限制性股票激励计划部分已授予但尚未解除限售的限制性股票的公告",
+      "label": "capital",
+      "label_zh": "资本运作",
+      "importance_label": "high",
+      "importance_score": 75,
+      "source_count": 3,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225733230.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225733230.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 75
+        },
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225733229.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 75
+        },
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225733228.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 75
+        }
+      ]
+    },
+    {
+      "story_id": "630afb9f0452",
+      "title": "委任獨立非執行董事；\n遵守上市規則；\n及\n變更薪酬委員會主席",
+      "label": "product",
+      "label_zh": "产品业务",
+      "importance_label": "medium",
+      "importance_score": 68,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100114_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100114_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328238+00:00",
+          "importance_score": 68
+        }
+      ]
+    },
+    {
+      "story_id": "21a6e834d9db",
+      "title": "[300857 协创数据] 关于向特定对象发行股票申请获得深圳证券交易所上市审核中心审核通过的公告",
+      "label": "product",
+      "label_zh": "产品业务",
+      "importance_label": "medium",
+      "importance_score": 68,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735500.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735500.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 68
+        }
+      ]
+    },
     {
       "story_id": "6960ea5596fe",
       "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -18,133 +135,1006 @@
         {
           "source": "MarketWatch",
           "url": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-          "published_at": "2026-12-19T21:30:00+00:00",
+          "published_at": "2026-12-20T17:05:00+00:00",
           "importance_score": 65
         }
       ]
     },
     {
-      "story_id": "4a34accc2b40",
-      "title": "Wired headphones and digital cameras are topping wish lists again. Why the ‘retro tech’ comeback is just beginning.",
+      "story_id": "01b28420929c",
+      "title": "I'm a psychologist who studies couples: People in the happiest relationships do 4 things during the holidays—that most neglect",
       "label": "macro",
       "label_zh": "宏观数据",
       "importance_label": "medium",
       "importance_score": 65,
       "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
+      "primary_url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
       "markets": [
         "us"
       ],
       "items": [
         {
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/wired-headphones-and-digital-cameras-are-topping-wish-lists-again-why-the-retro-tech-comeback-is-just-beginning-5d2bd736?mod=mw_rss_topstories",
-          "published_at": "2026-12-19T15:13:00+00:00",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/make-it/2026/12/20/ways-couples-can-handle-holiday-stress.html",
+          "published_at": "2026-12-20T13:04:02+00:00",
           "importance_score": 65
         }
       ]
     },
     {
-      "story_id": "6e68f82eb32d",
-      "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-      "label": "mna",
-      "label_zh": "并购重组",
+      "story_id": "8bc3904ee1f9",
+      "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+      "label": "macro",
+      "label_zh": "宏观数据",
       "importance_label": "medium",
       "importance_score": 65,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+      "primary_url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-          "published_at": "2026-12-19T04:28:46+00:00",
+          "url": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+          "published_at": "2026-12-20T12:45:45+00:00",
           "importance_score": 65
         }
       ]
     },
     {
-      "story_id": "110e1c58ce07",
-      "title": "'Avengers: Doomsday' puts CEO Josh D'Amaro's 'One Disney' strategy in focus",
-      "label": "management",
-      "label_zh": "管理层",
+      "story_id": "2b243fe7fcbf",
+      "title": "全球發售",
+      "label": "other",
+      "label_zh": "综合",
       "importance_label": "medium",
-      "importance_score": 55,
+      "importance_score": 60,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100110_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100110_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328317+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "f3ce8f28cb9a",
+      "title": "翌日披露報表",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100112_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100112_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328291+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "868a4e6f3349",
+      "title": "董事名單及彼等之角色及職能",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100116_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100116_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328234+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "3a240cec0bdb",
+      "title": "信達生物宣佈戰略收購浦合醫藥，夯實小分子研發實力，佈局前沿管線組合",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100118_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100118_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328231+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "04805e5c4e7a",
+      "title": "自願公告 - 阿奇霉素通過歐盟CEP認證",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100120_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100120_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328228+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "54b9b3a2555e",
+      "title": "公告 - 每日目標槓桿倍數",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100122_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100122_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328224+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "0447066702b9",
+      "title": "自願性公告 - 歌禮宣佈啟動ASC36_37o FDC的美國I期臨床研究，其有望成為同類首創每週一次口服、靶向胰淀素受體、GLP-1R、GIPR和GCGR的四靶點激動劑多肽，用於治療肥胖症",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100124_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100124_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328221+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "8b22b9e87ce6",
+      "title": "授出受限制股份單位",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100126_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100126_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328217+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "0cc99d87ce0e",
+      "title": "發行人剛在本網站英文版面發布一項公告，相應中文版本或會／或不會在本版面發布。",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100128_c.htm",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100128_c.htm",
+          "published_at": "2026-12-21T00:51:25.328214+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "d03bd465d990",
+      "title": "展示文件",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100129_c.htm",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100129_c.htm",
+          "published_at": "2026-12-21T00:51:25.328211+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "f2eebe75f88b",
+      "title": "須予披露交易\n注資合營公司\n及\n所得款項用途變更",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100160_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100160_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328207+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "a8ef2e4531c7",
+      "title": "沛富基金(股份代號 : 2821) 的資料",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100162_c.xlsx",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100162_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.328204+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "dd6afe6ead1e",
+      "title": "主要交易\n出售目標公司全部股權",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100164_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100164_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328200+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "c8425e795b0e",
+      "title": "基金章程",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100168_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100168_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328196+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "af06e927a162",
+      "title": "翌日披露報表 (股份發行人 - 已發行股本變動及&#x2f;或股份購回)",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100170_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100170_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328193+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "07d6a3f3ed65",
+      "title": "2846, 9846, 82846, 3115, 9115, 83115 NEWS",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100174_c.xlsx",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100174_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.328189+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "0eb280589cd4",
+      "title": "2823, 82823 NEWS",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100176_c.xlsx",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100176_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.328186+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "db88a4890c75",
+      "title": "3010, 9010, 83010 NEWS",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100178_c.xlsx",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100178_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.328183+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "71b00fd02b66",
+      "title": "9074, 3074, 9834, 2834, 2836, 9836 NEWS",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100180_c.xlsx",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100180_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.328179+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "d1f93bf57fae",
+      "title": "3067, 9067, 2801, 9801 NEWS",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100183_c.xlsx",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100183_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.328175+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "bd098f26a612",
+      "title": "82829, 9829, 2829 NEWS",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100188_c.xlsx",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100188_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.328171+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "4477d69a1d3e",
+      "title": "恒生招商彭博美國國債7-10年指數ETF &lt;03435&gt; 資料",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 2,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100190_c.xlsx",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100190_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.328165+00:00",
+          "importance_score": 60
+        },
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100192_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.328158+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "1105d7c710df",
+      "title": "交易所通告 - 停牌",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 2,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100194_c.htm",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100194_c.htm",
+          "published_at": "2026-12-21T00:51:25.328152+00:00",
+          "importance_score": 60
+        },
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/gem/2026/1221/2026122100196_c.htm",
+          "published_at": "2026-12-21T00:51:25.328142+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "c3130f921aab",
+      "title": "交易所通告 - 短暫停牌",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100198_c.htm",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100198_c.htm",
+          "published_at": "2026-12-21T00:51:25.328137+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "343a0ef78615",
+      "title": "恒生標普500指數ETF&lt;09195&gt; 資料",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100200_c.xlsx",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100200_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.328123+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "5177f6270bbd",
+      "title": "短暫停牌",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100172_c.pdf",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100172_c.pdf",
+          "published_at": "2026-12-21T00:51:25.328112+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "002d73053687",
+      "title": "ABF 香港創富債券指數基金(股份代號 : 2819)的資料",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "/listedco/listconews/sehk/2026/1221/2026122100202_c.xlsx",
+      "markets": [
+        "hk"
+      ],
+      "items": [
+        {
+          "source": "港交所披露",
+          "url": "/listedco/listconews/sehk/2026/1221/2026122100202_c.xlsx",
+          "published_at": "2026-12-21T00:51:25.323715+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "b8ddc11319b9",
+      "title": "[301038 深水规院] 关于控股股东国有股份拟无偿划转的提示性公告",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735553.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735553.PDF",
+          "published_at": "2026-12-20T23:40:10+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "c58a68f3f92a",
+      "title": "[603083 剑桥科技] 关于购买股权资产事项的进展暨签署股权转让协议之补充协议的公告",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735528.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735528.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "0200ff2c4c30",
+      "title": "[600105 永鼎股份] 永鼎股份关于转让控股子公司部分股权的进展暨签订股权转让协议之补充协议的公告",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735522.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735522.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "ca47ebb7b6cd",
+      "title": "[002482 广田集团] 关于控股股东增持公司股份计划的公告",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735498.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735498.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "3c3c300d02d9",
+      "title": "[603039 泛微网络] 泛微网络关于董事、高级管理人员未实施减持的公告",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735469.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735469.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "0202d8198f1a",
+      "title": "[605167 利柏特] 关于持股5%以上股东权益变动触及1%刻度的提示性公告",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735460.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735460.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "ec4f7869d886",
+      "title": "[603213 镇洋发展] 浙江镇洋发展股份有限公司关于浙江沪杭甬高速公路股份有限公司换股吸收合并浙江镇洋发展股份有限公司暨关联交易事项镇洋转债申报还本付息的第三次提示性公告",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735448.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735448.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "8d6b91a3bc9b",
+      "title": "[002334 英威腾] 关于全资子公司减资的公告",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225734947.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225734947.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "802a07f574ca",
+      "title": "[002431 ST棕榈] 关于控股股东筹划无偿划转部分公司股份的提示性公告",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225734753.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225734753.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "4c526799a750",
+      "title": "[301128 强瑞技术] 关于公司部分董事、高级管理人员增持公司股份计划实施进展暨增持时间过半的公告",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 60,
+      "source_count": 1,
+      "primary_url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225733416.PDF",
+      "markets": [
+        "cn"
+      ],
+      "items": [
+        {
+          "source": "巨潮资讯",
+          "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225733416.PDF",
+          "published_at": "2026-12-20T16:00:00+00:00",
+          "importance_score": 60
+        }
+      ]
+    },
+    {
+      "story_id": "149399d99da2",
+      "title": "3 big things we're watching in the holiday-shortened trading week ahead",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 50,
+      "source_count": 1,
+      "primary_url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/19/avengers-doomsday-disney-plus-josh-damaro.html",
-          "published_at": "2026-12-19T12:00:01+00:00",
-          "importance_score": 55
+          "url": "https://www.cnbc.com/investingclub/2026/12/20/3-big-things-were-watching-in-the-holiday-shortened-trading-week-ahead.html",
+          "published_at": "2026-12-20T18:18:35+00:00",
+          "importance_score": 50
         }
       ]
     },
     {
-      "story_id": "b7568b60940f",
-      "title": "You're not a bad person if you feel weird about a friend's big work win, says expert—here's how to handle it",
+      "story_id": "43e1f82c7f89",
+      "title": "Dec. 31 is the deadline to sign up for a bigger federal student loan autopay discount. Here’s how to get it",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 50,
+      "source_count": 1,
+      "primary_url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+      "markets": [
+        "us"
+      ],
+      "items": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/federal-student-loan-autopay-interest-rate-discount.html",
+          "published_at": "2026-12-20T14:30:01+00:00",
+          "importance_score": 50
+        }
+      ]
+    },
+    {
+      "story_id": "a13717ba2e32",
+      "title": "SpaceX aborts Starship test flight due to fuel leak",
       "label": "product",
       "label_zh": "产品业务",
       "importance_label": "medium",
       "importance_score": 48,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
+      "primary_url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "CNBC",
-          "url": "https://www.cnbc.com/make-it/2026/12/19/what-to-do-when-you-feel-weird-about-a-friends-big-work-win.html",
-          "published_at": "2026-12-19T15:30:01+00:00",
+          "url": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
+          "published_at": "2026-12-20T22:39:30+00:00",
           "importance_score": 48
         }
       ]
     },
     {
-      "story_id": "e85305932120",
-      "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-      "label": "other",
-      "label_zh": "综合",
+      "story_id": "a13fb110ff9a",
+      "title": "Stocks just surged out of correction territory — why that’s actually bad news for the bulls",
+      "label": "market",
+      "label_zh": "大盘行情",
       "importance_label": "medium",
-      "importance_score": 40,
+      "importance_score": 48,
       "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+      "primary_url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-          "published_at": "2026-12-19T23:00:00+00:00",
+          "url": "https://www.marketwatch.com/story/stocks-just-surged-out-of-correction-territory-why-thats-actually-bad-news-for-the-bulls-fb09e4c4?mod=mw_rss_topstories",
+          "published_at": "2026-12-20T13:00:00+00:00",
+          "importance_score": 48
+        }
+      ]
+    },
+    {
+      "story_id": "5e28447adadf",
+      "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 40,
+      "source_count": 1,
+      "primary_url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+      "markets": [
+        "us"
+      ],
+      "items": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
+          "published_at": "2026-12-20T23:45:53+00:00",
           "importance_score": 40
         }
       ]
     },
     {
-      "story_id": "85e99ba35f6c",
-      "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+      "story_id": "9fc8626594eb",
+      "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 40,
       "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+      "primary_url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
       "markets": [
         "us"
       ],
       "items": [
         {
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-          "published_at": "2026-12-19T22:00:00+00:00",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+          "published_at": "2026-12-20T20:06:14+00:00",
+          "importance_score": 40
+        }
+      ]
+    },
+    {
+      "story_id": "f283137a295a",
+      "title": "Anthropic to block Claude from being used to pretrain new AI models",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 40,
+      "source_count": 1,
+      "primary_url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+      "markets": [
+        "us"
+      ],
+      "items": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "published_at": "2026-12-20T19:30:58+00:00",
+          "importance_score": 40
+        }
+      ]
+    },
+    {
+      "story_id": "4ff4025a071c",
+      "title": "'Dunesday' shattered domestic box office records but didn't live up to analysts' lofty expectations",
+      "label": "other",
+      "label_zh": "综合",
+      "importance_label": "medium",
+      "importance_score": 40,
+      "source_count": 1,
+      "primary_url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+      "markets": [
+        "us"
+      ],
+      "items": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2026/12/20/dunesday-shatters-box-office-records-best-weekend-ever.html",
+          "published_at": "2026-12-20T18:18:29+00:00",
           "importance_score": 40
         }
       ]
@@ -165,259 +1155,202 @@
         {
           "source": "MarketWatch",
           "url": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-          "published_at": "2026-12-19T22:00:00+00:00",
+          "published_at": "2026-12-20T16:45:00+00:00",
           "importance_score": 40
         }
       ]
     },
     {
       "story_id": "6ad5d1cfad99",
-      "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+      "title": "I retired at 40 and felt like I lost my identity—the cure was returning to what I loved at 16",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 40,
-      "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+      "source_count": 2,
+      "primary_url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
       "markets": [
         "us"
       ],
       "items": [
+        {
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/make-it/2026/12/20/early-retirement-40-rediscovering-teenage-passions.html",
+          "published_at": "2026-12-20T16:30:02+00:00",
+          "importance_score": 40
+        },
         {
           "source": "MarketWatch",
           "url": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-          "published_at": "2026-12-19T20:15:00+00:00",
+          "published_at": "2026-12-20T14:00:00+00:00",
           "importance_score": 40
         }
       ]
     },
     {
-      "story_id": "e55637a6bce4",
-      "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+      "story_id": "3a004eea053c",
+      "title": "How Micron morphed into one of America’s biggest moneymakers — in three charts",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 40,
       "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+      "primary_url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-          "published_at": "2026-12-19T20:00:00+00:00",
+          "url": "https://www.marketwatch.com/story/how-micron-morphed-into-one-of-americas-biggest-moneymakers-in-three-charts-6a10ffa7?mod=mw_rss_topstories",
+          "published_at": "2026-12-20T15:01:00+00:00",
           "importance_score": 40
         }
       ]
     },
     {
-      "story_id": "41736b18550d",
-      "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
+      "story_id": "ada88072c2bd",
+      "title": "Can stocks pull off the sort of Christmas miracle we haven’t seen in 18 years?",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 40,
       "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
+      "primary_url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-          "published_at": "2026-12-19T19:31:00+00:00",
+          "url": "https://www.marketwatch.com/story/can-stocks-pull-off-a-christmas-miracle-like-we-havent-seen-in-18-years-a3384e74?mod=mw_rss_topstories",
+          "published_at": "2026-12-20T14:59:00+00:00",
           "importance_score": 40
         }
       ]
     },
     {
-      "story_id": "c782e5a0ca8a",
-      "title": "From market rout to rally: How we navigated Wall Street's wild week in stocks",
+      "story_id": "887dda7a16ec",
+      "title": "Nearly half of U.S. workers couldn’t cover 3 months of bills if they lost their job—but you may have to save less than you think, says expert",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 40,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
+      "primary_url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "CNBC",
-          "url": "https://www.cnbc.com/investingclub/2026/12/19/from-market-rout-to-rally-how-we-navigated-wall-streets-wild-week-in-stocks.html",
-          "published_at": "2026-12-19T18:19:58+00:00",
+          "url": "https://www.cnbc.com/make-it/2026/12/20/how-much-emergency-fund-to-save.html",
+          "published_at": "2026-12-20T14:00:01+00:00",
           "importance_score": 40
         }
       ]
     },
     {
-      "story_id": "0975cda7c385",
-      "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+      "story_id": "3e0c92e7638c",
+      "title": "Iran-backed Houthis strike Jeddah gas company, Saudi-led coalition says",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 40,
       "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-      "markets": [
-        "us"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-          "published_at": "2026-12-19T15:00:00+00:00",
-          "importance_score": 40
-        }
-      ]
-    },
-    {
-      "story_id": "452f577080d3",
-      "title": "Buy-now-pay-later is a ‘slippery slope’ for teens learning to use money",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 40,
-      "source_count": 1,
-      "primary_url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-      "markets": [
-        "us"
-      ],
-      "items": [
-        {
-          "source": "MarketWatch",
-          "url": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-          "published_at": "2026-12-19T15:00:00+00:00",
-          "importance_score": 40
-        }
-      ]
-    },
-    {
-      "story_id": "0617da7e0919",
-      "title": "How a bootleg console-only version of GTA VI got running on PCs, thanks in part to AI",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 40,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
+      "primary_url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/19/gta-6-ai-pc-builds.html",
-          "published_at": "2026-12-19T14:59:19+00:00",
+          "url": "https://www.cnbc.com/2026/12/20/houthis-strike-saudi-gas-company.html",
+          "published_at": "2026-12-20T13:26:34+00:00",
           "importance_score": 40
         }
       ]
     },
     {
-      "story_id": "c077675ba00f",
-      "title": "Congress could take another crack at improving the U.S. retirement savings system via 'Secure 3.0.' Here’s what may be on the table",
+      "story_id": "c1f6df03e7c3",
+      "title": "Airlines bet on the rich like never before to fuel profits for years to come",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 40,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
+      "primary_url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/19/secure-3-retirement-congress-2027.html",
-          "published_at": "2026-12-19T14:30:01+00:00",
+          "url": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+          "published_at": "2026-12-20T13:08:38+00:00",
           "importance_score": 40
         }
       ]
     },
     {
-      "story_id": "33ec4b82e11a",
-      "title": "Gen Zers nearing 30 feel ready to grow up. Will the world let them?",
+      "story_id": "b3a2b59f7e1c",
+      "title": "Running shoes are booming. Wall Street isn't sold",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 40,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
+      "primary_url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "CNBC",
-          "url": "https://www.cnbc.com/make-it/2026/12/19/oldest-gen-zers-turning-30.html",
-          "published_at": "2026-12-19T13:10:02+00:00",
+          "url": "https://www.cnbc.com/2026/12/20/running-shoe-sales-on-deckers-stock.html",
+          "published_at": "2026-12-20T13:00:01+00:00",
           "importance_score": 40
         }
       ]
     },
     {
-      "story_id": "10229515ea02",
-      "title": "Democrats disagree on how urgently to pursue key issues like Medicare for All, CNBC survey finds",
+      "story_id": "fa56a9ef3ba1",
+      "title": "Beware AI toys this holiday season: They could make raising successful kids harder, childhood development experts say",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 40,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
+      "primary_url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/19/democrats-medicare-for-all-priorities-cnbc-survey.html",
-          "published_at": "2026-12-19T13:00:01+00:00",
+          "url": "https://www.cnbc.com/make-it/2026/12/20/ai-toys-kids-child-development.html",
+          "published_at": "2026-12-20T13:00:01+00:00",
           "importance_score": 40
         }
       ]
     },
     {
-      "story_id": "064a4b42b9cb",
-      "title": "The mail carrier earning $44K a year who wants to be a TikTok star: 'If I have a shot at creating a fulfilling life, then I want to give it my all'",
+      "story_id": "15782a99d6cf",
+      "title": "New Berkshire buys push its Delta stake above 10%",
       "label": "other",
       "label_zh": "综合",
       "importance_label": "medium",
       "importance_score": 40,
       "source_count": 1,
-      "primary_url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
+      "primary_url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
       "markets": [
         "us"
       ],
       "items": [
         {
           "source": "CNBC",
-          "url": "https://www.cnbc.com/make-it/2026/12/19/the-mail-carrier-earning-44k-a-year-who-wants-to-be-a-tiktok-star.html",
-          "published_at": "2026-12-19T13:00:01+00:00",
-          "importance_score": 40
-        }
-      ]
-    },
-    {
-      "story_id": "ab633f642f56",
-      "title": "Countries are racing to build small nuclear reactors. They disagree on who should pay",
-      "label": "other",
-      "label_zh": "综合",
-      "importance_label": "medium",
-      "importance_score": 40,
-      "source_count": 1,
-      "primary_url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-      "markets": [
-        "us"
-      ],
-      "items": [
-        {
-          "source": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/19/small-modular-reactor-nuclear-funding-smr-rolls-royce-sge.html",
-          "published_at": "2026-12-19T06:00:01+00:00",
+          "url": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
+          "published_at": "2026-12-20T12:30:21+00:00",
           "importance_score": 40
         }
       ]
